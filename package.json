@@ -1,8 +1,14 @@
 {
-  "name": "cx-snippets",
-  "displayName": "cx-snippets",
+  "name": "snippets-for-cxjs",
+  "displayName": "CxJs Snippets",
   "description": "CxJs useful snippets",
   "version": "0.0.1",
+  "publisher": "dusko",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pili01/cx-snippets.git"
+  },
+  "license": "MIT",
   "engines": {
     "vscode": "^1.108.1"
   },

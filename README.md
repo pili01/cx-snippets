@@ -1,65 +1,95 @@
-# cx-snippets README
+# CxJS Snippets
 
-This is the README for your extension "cx-snippets". After writing up a brief description, we recommend including the following sections.
+A VS Code extension providing useful code snippets for CxJS framework development. This extension includes snippets for creating components, controllers, models, and other common CxJS patterns.
 
 ## Features
 
-Describe specific features of your extension including screenshots of your extension in action. Image paths are relative to this README file.
+This extension provides the following snippets for JavaScript, TypeScript, and their React variants:
 
-For example if there is an image subfolder under your extension project workspace:
+## Available Snippets
 
-\!\[feature X\]\(images/feature-x.png\)
+| Snippet Name               | Prefix                  | Description                                | Generated Code                                                         |
+| -------------------------- | ----------------------- | ------------------------------------------ | ---------------------------------------------------------------------- |
+| **Print to console**       | `log`, `console`        | Inserts a console.log statement            | `console.log('');`                                                     |
+| **Create CxJs component**  | `cmp`, `cxcomponent`    | Creates a CxJS functional component        | Full functional component boilerplate with `createFunctionalComponent` |
+| **Create CxJs controller** | `con`, `cxcontroller`   | Creates a CxJS controller class            | Controller class with `onInit()` and `onDestroy()` methods             |
+| **Try catch block**        | `trc`, `cxtrycatch`     | Creates a try-catch block with error toast | Try-catch block with `showErrorToast(e)`                               |
+| **Hot promise window**     | `hotwin`, `cxhotwindow` | Creates a hot promise window factory       | Complete window factory with props interface and configuration         |
+| **Create model**           | `mod`, `cxmodel`        | Creates a typed CxJS model                 | Model interface with `createAccessorModelProxy`                        |
 
-> Tip: Many popular extensions utilize animations. This is an excellent way to show off your extension! We recommend short, focused animations that are easy to follow.
+## Usage
+
+1. Start typing one of the prefix keywords in your JavaScript/TypeScript file
+2. Select the snippet from the autocomplete dropdown
+3. Press `Tab` to insert the snippet
+4. Use `Tab` to navigate between placeholders in the snippet
+
+### Example: Creating a CxJS Component
+
+Type `cmp` or `cxcomponent` and press `Tab`:
+
+```javascript
+import { createFunctionalComponent } from "cx/ui";
+export default createFunctionalComponent(() => (
+  <cx>
+    <div>// cursor position</div>
+  </cx>
+));
+```
+
+### Example: Creating a CxJS Controller
+
+Type `con` or `cxcontroller` and press `Tab`:
+
+```javascript
+import { Controller } from "cx/ui";
+export default class extends Controller {
+  onInit() {}
+  onDestroy() {}
+}
+```
+
+### Example: Creating a Typed Model
+
+Type `mod` or `cxmodel` and press `Tab`:
+
+```typescript
+import { createAccessorModelProxy } from "cx/data";
+
+export interface Model {
+  $page: {
+    /* your properties here */
+  };
+}
+
+export default createAccessorModelProxy<Model>();
+```
 
 ## Requirements
 
-If you have any requirements or dependencies, add a section describing those and how to install and configure them.
+- VS Code 1.50.0 or higher
+- CxJS framework project
 
-## Extension Settings
+## Supported Languages
 
-Include if your extension adds any VS Code settings through the `contributes.configuration` extension point.
+- JavaScript (`.js`, `.jsx`)
+- TypeScript (`.ts`, `.tsx`)
 
-For example:
+## Documentation
 
-This extension contributes the following settings:
+For more information about CxJS:
 
-* `myExtension.enable`: Enable/disable this extension.
-* `myExtension.thing`: Set to `blah` to do something.
-
-## Known Issues
-
-Calling out known issues can help limit users opening duplicate issues against your extension.
+- [CxJS Official Documentation](https://docs.cxjs.io/)
+- [Functional Components](https://docs.cxjs.io/concepts/functional-components)
+- [Controllers](https://docs.cxjs.io/concepts/controllers)
+- [Typed Models](https://docs.cxjs.io/concepts/typed-models)
 
 ## Release Notes
 
-Users appreciate release notes as you update your extension.
-
 ### 1.0.0
 
-Initial release of ...
-
-### 1.0.1
-
-Fixed issue #.
-
-### 1.1.0
-
-Added features X, Y, and Z.
+Initial release with 6 essential CxJS snippets
 
 ---
 
-## Working with Markdown
-
-You can author your README using Visual Studio Code. Here are some useful editor keyboard shortcuts:
-
-* Split the editor (`Cmd+\` on macOS or `Ctrl+\` on Windows and Linux).
-* Toggle preview (`Shift+Cmd+V` on macOS or `Shift+Ctrl+V` on Windows and Linux).
-* Press `Ctrl+Space` (Windows, Linux, macOS) to see a list of Markdown snippets.
-
-## For more information
-
-* [Visual Studio Code's Markdown Support](http://code.visualstudio.com/docs/languages/markdown)
-* [Markdown Syntax Reference](https://help.github.com/articles/markdown-basics/)
-
-**Enjoy!**
+**Enjoy coding with CxJS!**
