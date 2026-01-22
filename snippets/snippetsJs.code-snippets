@@ -1,0 +1,64 @@
+{
+    // Place your global snippets here. Each snippet is defined under a snippet name and has a scope, prefix, body and
+    // description. Add comma separated ids of the languages where the snippet is applicable in the scope field. If scope
+    // is left empty or omitted, the snippet gets applied to all languages. The prefix is what is
+    // used to trigger the snippet and the body will be expanded and inserted. Possible variables are:
+    // $1, $2 for tab stops, $0 for the final cursor position, and ${1:label}, ${2:another} for placeholders.
+    // Placeholders with the same ids are connected.
+    "Print to console": {
+        "scope": "javascript,javascriptreact,typescript,typescriptreact",
+        "prefix": [
+            "log",
+            "console"
+        ],
+        "body": [
+            "console.log('$1');",
+            "$2"
+        ],
+        "description": "Log output to console",
+    },
+    "Create CxJs component": {
+        "scope": "javascript,javascriptreact,typescript,typescriptreact",
+        "prefix": [
+            "cmp",
+            "cxcomponent"
+        ],
+        "body": [
+            "import { createFunctionalComponent } from 'cx/ui';\nexport default createFunctionalComponent(() => (\n\t<cx>\n\t\t<div>\n\t\t\t$0\n\t\t</div>\n\t</cx>\n));",
+        ],
+        "description": "Create CxJS functional component. Docs: https://docs.cxjs.io/concepts/functional-components#functional-components",
+    },
+    "Create CxJs controller": {
+        "scope": "javascript,javascriptreact,typescript,typescriptreact",
+        "prefix": [
+            "con",
+            "cxcontroller"
+        ],
+        "body": [
+            "import { Controller } from 'cx/ui';\nexport default class extends Controller {\nonInit() {}\nonDestroy() {}\n}",
+        ],
+        "description": "Create CxJS functional controller. Docs: https://docs.cxjs.io/concepts/controllers#controllers",
+    },
+    "Try catch block": {
+        "scope": "javascript,javascriptreact,typescript,typescriptreact",
+        "prefix": [
+            "trc",
+            "cxtrycatch"
+        ],
+        "body": [
+            "try{\n\t$0\n} catch(e) {\n\tshowErrorToast(e);\n\tconsole.error(e);\n}"
+        ],
+        "description": "Create try catch block with showErrorToast",
+    },
+    "Hot promise window js": {
+        "scope": "javascript,javascriptreact",
+        "prefix": [
+            "hotwin",
+            "cxhotwindow"
+        ],
+        "body": [
+            "import { createHotPromiseWindowFactoryWithProps, Window } from 'cx/widgets';\nexport const openWindowName = createHotPromiseWindowFactoryWithProps(\n   module,\n   ({}) =>\n      (resolve) =>\n         Window.create({\n            title: 'Window Title',\n            center: true,\n            modal: true,\n            closeOnEscape: true,\n            dismissOnPopState: true,\n            onDestroy: () => resolve(false),\n            children: <cx>$0</cx>,\n         }),\n);\n"
+        ],
+        "description": "Create hot promise window",
+    },
+}

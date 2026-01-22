@@ -46,12 +46,12 @@
             "cxtrycatch"
         ],
         "body": [
-            "try{\n\t$0\n} catch(e) {\n\tshowErrorToast(e);\n}"
+            "try{\n\t$0\n} catch(e) {\n\tshowErrorToast(e);\n\tconsole.error(e);\n}"
         ],
         "description": "Create try catch block with showErrorToast",
     },
     "Hot promise window": {
-        "scope": "javascript,javascriptreact,typescript,typescriptreact",
+        "scope": "typescript,typescriptreact",
         "prefix": [
             "hotwin",
             "cxhotwindow"
@@ -62,7 +62,7 @@
         "description": "Create hot promise window",
     },
     "Create model": {
-        "scope": "javascript,javascriptreact,typescript,typescriptreact",
+        "scope": "typescript,typescriptreact",
         "prefix": [
             "mod",
             "cxmodel"

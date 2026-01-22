@@ -4,7 +4,7 @@ A VS Code extension providing useful code snippets for CxJS framework developmen
 
 ## Features
 
-This extension provides the following snippets for JavaScript, TypeScript, and their React variants:
+This extension provides the following snippets for JavaScript, TypeScript:
 
 ## Available Snippets
 
